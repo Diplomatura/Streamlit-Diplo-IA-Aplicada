@@ -5,6 +5,8 @@ Este repo tiene dos mini‑apps hechas con Streamlit. Las corrés con uv (gestio
 - **`demo_st_facerec`**: cargás una URL de imagen, detecta y recorta caras. Si le ponés tu API key de OpenAI, además intenta estimar emoción, sexo aparente y grupo etario.
 - **`demo_st_llm`**: chat simple contra la API de DeepSeek, con respuestas en streaming y controles básicos (modelo, temperatura, etc.).
 
+![imagen](assets/app_solo_python.png)
+
 ## Requisitos
 
 - **uv** instalado. Si no lo tenés, revisá en la página oficial de uv (https://docs.astral.sh/uv/getting-started/installation/) cómo instalarlo según tu sistema operativo.
@@ -57,3 +59,11 @@ uv administra entornos y dependencias rápido. Entra a cada carpeta y corré `uv
 ## No dudes en preguntar
 
 Si tenés dudas, no dudés en preguntarme o pasarle este mismo contenido a tu LLM de confianza para que te desglose con paciencia y a tu ritmo. 😊
+
+# Streamlit de reconocimiento facial
+
+Una de las apps la hice para imitar el comportamiento de una aplicación que vi en un bazar chino en el centro de Córdoba, en el cual al entrar al local hay un cámara y un programa que recorta las caras de todos y analiza las expresiones.
+
+Acá una imagen para mostrar la inspiración original.
+
+![bazarchino](assets/bazar2.jpeg)
