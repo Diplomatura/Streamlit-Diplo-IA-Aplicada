@@ -1,0 +1,25 @@
+[project]
+name = "recorte-caras"
+version = "0.1.0"
+description = "App Streamlit para recortar caras desde una URL"
+requires-python = ">=3.9"
+
+dependencies = [
+  "streamlit>=1.37",
+  "face-recognition>=1.3",
+  "pillow>=10.0",
+  "requests>=2.31",
+  "numpy>=1.26",
+  "face-recognition-models",
+  "setuptools>=80.9.0",
+  "opencv-python-headless>=4.10.0.84",
+  "python-dotenv>=1.1.1",
+  "openai>=1.107.3",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.sources]
+face-recognition-models = { git = "https://github.com/ageitgey/face_recognition_models" }
+
